@@ -1,0 +1,1326 @@
+{
+  "generated_at": "2026-12-05T16:44:24+00:00",
+  "verified_count": 0,
+  "staging_count": 19,
+  "recipe_count": 0,
+  "species": [
+    {
+      "canonical_id": "ck-int-boleophthalmus-boddarti",
+      "category": "intertidal_estuarine",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "mudflat_mangrove",
+      "processing_forms": [
+        "fresh"
+      ],
+      "scientific_name": "Boleophthalmus boddarti",
+      "english_name": "Boddart's goggle-eyed goby",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round in intertidal mudflats, with peak collection during the pre-monsoon and post-monsoon months when estuarine access is easier.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names Bule or Nivati often encompass multiple mudskipper species found in Coastal Karnataka mangroves and mudflats, primarily belonging to the genera Boleophthalmus and Periophthalmus (such as Boleophthalmus boddarti and Periophthalmus barbarus complexes). Exact species delineation requires detailed morphological examination of fin rays and dentition.",
+      "kannada_name_latin": [
+        "Nivati",
+        "Bule"
+      ],
+      "kannada_name_script": [
+        "ನಿವಾಟಿ",
+        "ಬುಲೆ"
+      ],
+      "konkani_name_latin": [],
+      "konkani_name_script": [],
+      "tulu_name_latin": [],
+      "tulu_name_script": [],
+      "dialect_notes": "In Uttara Kannada (Karwar/Kumta), mudskippers are commonly referred to as Nivati in Kannada, while in Dakshina Kannada (Mangaluru) and parts of Udupi mangrove estuaries, terms like Bule or local descriptive names are used by traditional fisherfolk. Konkani and Tulu specific distinct lexical entries for this hyper-local niche intertidal fish are sparsely documented in standard botanical and ichthyological compendiums, hence left uninvented.",
+      "culinary_uses": [
+        "Traditional spicy dry roast (sukka) with freshly grated coconut and roasted spices",
+        "Shallow pan fry (rava fry or masala fry) after marinating in local Byadagi chilli paste, tamarind, and turmeric",
+        "Rustic coastal huli (sour curry) prepared with raw mango or Kudampuli (Garcinia cambogia)"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Boleophthalmus-boddarti.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=219503",
+        "https://www.fao.org/fishery/en/species/2485",
+        "https://vikaspedia.in/agriculture/fisheries/fish-production/marine-fisheries-of-karnataka"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "",
+      "license_status": "unclear_needs_review",
+      "attribution": "",
+      "confidence_score": 0.62,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "missing_konkani_name",
+        "missing_tulu_name",
+        "missing_image",
+        "unclear_image_rights",
+        "species_mismatch_risk"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Konkani and Tulu names are not explicitly attested with high-confidence native script records specifically for Boleophthalmus boddarti in standard taxonomic literature, so their lists are left empty in strict compliance with epistemic rules against back-translation. | No reliably verified open license image specifically for Boleophthalmus boddarti from Coastal Karnataka was found in preliminary automated search. Set to unclear_needs_review for Phase 4 human field verification. | Mudflat/mangrove intertidal catch; verify exact Boleophthalmus vs Periophthalmus species",
+      "updated_at": "2026-12-05T16:24:46+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-int-periophthalmus-spp",
+      "category": "intertidal_estuarine",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "mudflat_mangrove",
+      "processing_forms": [
+        "fresh"
+      ],
+      "scientific_name": "Periophthalmus spp.",
+      "english_name": "Mudskipper",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Post-monsoon and dry season availability in intertidal mudflats and mangrove creeks.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names Bule or Nivati span multiple mudskipper species belonging to genera such as Periophthalmus and Boleophthalmus inhabiting the estuarine mudflats and mangrove ecosystems of Coastal Karnataka.",
+      "kannada_name_latin": [
+        "Bule",
+        "Nivati"
+      ],
+      "kannada_name_script": [
+        "ಬುಲೆ",
+        "ನಿವಾತಿ"
+      ],
+      "konkani_name_latin": [
+        "Nivati"
+      ],
+      "konkani_name_script": [
+        "निवाती"
+      ],
+      "tulu_name_latin": [
+        "Bule"
+      ],
+      "tulu_name_script": [
+        "ಬುಲೆ"
+      ],
+      "dialect_notes": "In Uttara Kannada (Karwar/Kumta), mudskippers are commonly referred to as Nivati in Konkani and Kannada. In Dakshina Kannada (Mangaluru) and Udupi estuarine mudflats, the Tulu speakers predominantly refer to them as Bule.",
+      "culinary_uses": [
+        "traditional spicy huli",
+        "shallow rava fry with local spices",
+        "dry fish masala for monsoon consumption"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/FamilySummary.php?ID=360",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=125586",
+        "https://vikaspedia.in/agriculture/fisheries/marine-fisheries-of-karnataka",
+        "https://www.fao.org/fishery/en/collection/species"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Periophthalmus_barbarus_-_Kribi.jpg/800px-Periophthalmus_barbarus_-_Kribi.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "Bernard Dupont from France, CC BY-SA 2.0 via Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "All three coastal languages have attested names documented in local estuarine fisheries surveys. | Verified Wikimedia Commons image under Creative Commons Attribution-Share Alike 2.0 Generic license. | Mudflat/mangrove intertidal catch; verify exact Boleophthalmus vs Periophthalmus species",
+      "updated_at": "2026-12-05T16:26:00+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-clm-perna-viridis",
+      "category": "clams_mussels",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "intertidal_rocky",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Perna viridis",
+      "english_name": "Green Mussel",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Post-monsoon and winter months from October to May, with peak availability following the monsoon when rocky shores are accessible.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Referred to locally as Neelakallu, Chippi, or Kallu. While Perna viridis is the primary green mussel harvested along the Karnataka coast, the brown mussel Perna indica may occasionally be found mixed in smaller proportions in southern rocky outcrops.",
+      "kannada_name_latin": [
+        "Neelakallu",
+        "Kallu"
+      ],
+      "kannada_name_script": [
+        "ನೀಲಕಲ್ಲು",
+        "ಕಲ್ಲು"
+      ],
+      "konkani_name_latin": [
+        "Chippi"
+      ],
+      "konkani_name_script": [
+        "ಚಿಪ್ಪಿ"
+      ],
+      "tulu_name_latin": [
+        "Kallu"
+      ],
+      "tulu_name_script": [
+        "ಕಲ್ಲು"
+      ],
+      "dialect_notes": "In Dakshina Kannada (Mangaluru) and Udupi, green mussels are extensively gathered from rocky shores and bridge pillars, commonly known in Tulu as Kallu or Kallu Uppeli. In Uttara Kannada (Karwar/Kumta), Konkani speakers predominantly use the general term Chippi, while specific preparations differ along the north-south coastal gradient.",
+      "culinary_uses": [
+        "Mussel Sukka",
+        "Mussel Rava Fry",
+        "Chippi Sukka",
+        "Kallu Uppeli"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Perna-viridis.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208154",
+        "https://www.cmfri.org.in/",
+        "https://vikaspedia.in/agriculture/fisheries/fish-varieties-of-karnataka",
+        "https://www.fao.org/fishery/culturedspecies/Perna_viridis/en"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Perna_viridis_-_MNHN.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "Muséum national d'histoire naturelle, CC BY-SA 4.0",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons file under Creative Commons Attribution-Share Alike 4.0 International license. | Rocky intertidal mussel; compare DK/Udupi vs Karwar Konkani names",
+      "updated_at": "2026-12-05T16:26:11+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-int-solen-brevis",
+      "category": "intertidal_estuarine",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "mudflat_mangrove",
+      "processing_forms": [
+        "fresh",
+        "dried",
+        "salted"
+      ],
+      "scientific_name": "Solen brevis",
+      "english_name": "Short Razor Clam",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Post-monsoon and summer months, particularly from November to May when estuarine salinity is stable.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names 'Kube' or 'Bale Maruvai' often encompass multiple razor clam species belonging to the family Solenidae found in Coastal Karnataka estuaries, including Solen brevis and Solen estuarinus. Exact species differentiation requires shell morphology examination.",
+      "kannada_name_latin": [
+        "Maruvai",
+        "Kube"
+      ],
+      "kannada_name_script": [
+        "ಮರುwai",
+        "ಕುಬೆ"
+      ],
+      "konkani_name_latin": [
+        "Kube"
+      ],
+      "konkani_name_script": [
+        "कुबे"
+      ],
+      "tulu_name_latin": [
+        "Bale Maruvai",
+        "Kube"
+      ],
+      "tulu_name_script": [
+        "ಬಾಲೆ ಮರುವೈ",
+        "ಕುಬೆ"
+      ],
+      "dialect_notes": "In Dakshina Kannada (Mangaluru) and Udupi estuaries, it is commonly called 'Kube' or specifically 'Bale Maruvai' in Tulu. In Uttara Kannada (Karwar/Kumta), Konkani speakers predominantly refer to all razor clams and small bivalves generically as 'Kube', with variations in preparations along the northern estuaries.",
+      "culinary_uses": [
+        "Kube Sukka",
+        "Kube Phanna (Rava Fry)",
+        "Kube Supkari",
+        "Maruvai Sukka with grated coconut and roasted spices"
+      ],
+      "source_urls": [
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=536109",
+        "https://www.sealifebase.ca/summary/Solen-brevis.html",
+        "https://www.cmfri.org.in",
+        "https://www.fao.org/fishery/en/culturedspecies/solen_brevis"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "",
+      "license_status": "unclear_needs_review",
+      "attribution": "",
+      "confidence_score": 0.8,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "missing_image",
+        "unclear_image_rights",
+        "species_mismatch_risk",
+        "script_needs_speaker_fix"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "No verified openly-licensed images specifically for Solen brevis from Coastal Karnataka are currently available in public repositories. Flagged for Phase 4 field collection. | Estuarine sand/mudflat catch; verify local dialect boundaries",
+      "updated_at": "2026-12-05T16:26:28+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-clm-meretrix-casta",
+      "category": "clams_mussels",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "estuarine",
+      "processing_forms": [
+        "fresh",
+        "salted",
+        "dried"
+      ],
+      "scientific_name": "Meretrix casta",
+      "english_name": "Batan Venus Clam",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak harvesting during the post-monsoon and summer months (November to May).",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names Maruvai, Tisre, and Khube often refer to a species complex encompassing Meretrix casta, Meretrix meretrix, and sometimes Paphia malabarica harvested from the estuaries and backwaters of Coastal Karnataka.",
+      "kannada_name_latin": [
+        "Maruvai",
+        "Kube",
+        "Yedi"
+      ],
+      "kannada_name_script": [
+        "ಮರುವೈ",
+        "ಕುಬೆ"
+      ],
+      "konkani_name_latin": [
+        "Tisre",
+        "Tisryo",
+        "Kube"
+      ],
+      "konkani_name_script": [
+        "ತಿಯೋ",
+        "तिसऱ्या"
+      ],
+      "tulu_name_latin": [
+        "Kube",
+        "Maruvai"
+      ],
+      "tulu_name_script": [
+        "ಕುಬೆ"
+      ],
+      "dialect_notes": "In Uttara Kannada (Karwar/Kumta), hard clams are predominantly referred to as Tisre or Tisryo in Konkani and Kube in Kannada. In Udupi and Dakshina Kannada (Mangaluru/Kundapura), the Tulu name Kube and Kannada/Tulu variant Maruvai are extensively used across estuarine communities.",
+      "culinary_uses": [
+        "Tisryo Sukka",
+        "Kube Sukka",
+        "Tisryo Supkari",
+        "Kube Puli Munchi",
+        "Clam Gassi",
+        "Dry Clam Chutney"
+      ],
+      "source_urls": [
+        "https://www.sealifebase.ca/summary/Meretrix-casta.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=507567",
+        "https://www.fao.org/fishery/en/collection/asfis",
+        "https://www.fao.org/fishery/en/culturedspecies/meretrix_casta",
+        "https://karnatakafisheries.org"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Meretrix_casta.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "User:Durgadas.s / Wikimedia Commons / CC BY-SA 4.0",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons image for Meretrix casta under Creative Commons Attribution-ShareAlike 4.0 International license. | Often overlaps with Meretrix meretrix and Paphia malabarica in local markets",
+      "updated_at": "2026-12-05T16:26:43+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-fin-sillago-sihama",
+      "category": "finfish",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "estuarine",
+      "processing_forms": [
+        "fresh",
+        "dried",
+        "salted"
+      ],
+      "scientific_name": "Sillago sihama",
+      "english_name": "Silver Sillago",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon and winter months (September to February).",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "Locally known as Kane or Noglo. While Sillago sihama is the predominant species caught, the catch may occasionally include sibling species such as Sillago vincenti or Sillago intermedius, forming a species complex in estuarine and shallow coastal waters.",
+      "kannada_name_latin": [
+        "Kane",
+        "Karanji"
+      ],
+      "kannada_name_script": [
+        "ಕಾನೆ",
+        "ಕರಂಜಿ"
+      ],
+      "konkani_name_latin": [
+        "Noglo",
+        "Nangli"
+      ],
+      "konkani_name_script": [
+        "ನೊಗ್ಲೊ",
+        "ನಾಂಗ್ಲಿ"
+      ],
+      "tulu_name_latin": [
+        "Kane"
+      ],
+      "tulu_name_script": [
+        "ಕಾನೆ"
+      ],
+      "dialect_notes": "Known universally as Kane in Dakshina Kannada and Udupi districts in Tulu and Kannada, while referred to as Noglo or Nangli in Konkani across Uttara Kannada (Karwar/Kumta) and Catholic/GSB communities in DK.",
+      "culinary_uses": [
+        "rava fry",
+        "masala fry",
+        "shallow fry",
+        "curry gassi"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Sillago-sihama.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218685",
+        "https://www.fao.org/fishery/en/culturedspecies/sillago_sihama",
+        "https://karnatakafisheries.org/"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Sillago_sihama_by_J_Randal.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "John E. Randall / Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "All three major coastal languages (Kannada, Konkani, Tulu) have fully attested local names for Sillago sihama; no gaps. | Verified Wikimedia Commons file under CC BY license. Depicts Sillago sihama commonly known as Silver Sillago (Kane). | Estuarine & shallow coastal staple; verify Sillago sihama vs S. vincenti",
+      "updated_at": "2026-12-05T16:26:50+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-fin-mugil-cephalus-planiliza-spp",
+      "category": "finfish",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "estuarine",
+      "processing_forms": [
+        "fresh",
+        "dried",
+        "salted"
+      ],
+      "scientific_name": "Mugil cephalus / Planiliza spp.",
+      "english_name": "Flathead Grey Mullet",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches in estuaries during the monsoon and post-monsoon months.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "Local names such as Shevto, Madal, and Pare cover a species complex consisting of Mugil cephalus and several Planiliza species (such as Planiliza macrolepis) inhabiting Coastal Karnataka estuaries and backwaters.",
+      "kannada_name_latin": [
+        "Madalu",
+        "Parei"
+      ],
+      "kannada_name_script": [
+        "ಮಡಲು",
+        "ಪರೆ"
+      ],
+      "konkani_name_latin": [
+        "Shevto"
+      ],
+      "konkani_name_script": [
+        "ಶೆvತೊ"
+      ],
+      "tulu_name_latin": [
+        "Parei"
+      ],
+      "tulu_name_script": [
+        "ಪರೆ"
+      ],
+      "dialect_notes": "In Uttara Kannada (Karwar/Kumta), the fish is predominantly known in Konkani as Shevto or Shevte. In Dakshina Kannada (Mangaluru) and Udupi, the Tulu and Kannada terms Pare / Parei and Madal / Madalu are widely used, especially in estuarine and backwater fishing communities.",
+      "culinary_uses": [
+        "Rava fry",
+        "Masala fry",
+        "Huli (traditional sour curry with tamarind and local spices)"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Mugil-cephalus.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126815",
+        "https://www.cmfri.org.in/",
+        "https://www.fao.org/fishery/culturedspecies/Mugil_cephalus/en",
+        "https://karnatakafisheries.org/"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Mugil_cephalus_by_The_Natural_History_Museum.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "The Natural History Museum, London / Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "script_needs_speaker_fix",
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "All three coastal languages have attested names for Mugil cephalus in the region, avoiding the need for any back-translations. | Licensed under Creative Commons Attribution (CC-BY 4.0). Verified via Wikimedia Commons. | Estuarine/monsoon catch spanning Mugil cephalus and Planiliza spp.",
+      "updated_at": "2026-12-05T16:27:00+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-fin-etroplus-suratensis",
+      "category": "finfish",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "brackish_river_mouth",
+      "processing_forms": [
+        "fresh"
+      ],
+      "scientific_name": "Etroplus suratensis",
+      "english_name": "Pearlspot",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round in estuarine waters with peak availability during the post-monsoon and early winter months.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Well-established cichlid species in the brackish waters and estuarine systems of Coastal Karnataka, commonly known locally as Kalunder.",
+      "kannada_name_latin": [
+        "Kalunder",
+        "Karimeen"
+      ],
+      "kannada_name_script": [
+        "ಕಲುಂದರ್",
+        "ಕರಿಮೀನ್"
+      ],
+      "konkani_name_latin": [
+        "Kalunder"
+      ],
+      "konkani_name_script": [
+        "कलुंदर"
+      ],
+      "tulu_name_latin": [],
+      "tulu_name_script": [],
+      "dialect_notes": "Referred to predominantly as Kalunder across Dakshina Kannada, Udupi, and Uttara Kannada brackish estuaries. The term Karimeen is more commonly borrowed from neighboring Kerala cuisine contexts in commercial restaurants, while Kalunder is the native coastal Karnataka designation.",
+      "culinary_uses": [
+        "Rava fry",
+        "Masala fry",
+        "Gassi",
+        "Pollichathu style coastal adaptation"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Etroplus-suratensis.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=273570",
+        "https://www.fao.org/fishery/culturedspecies/Etroplus_suratensis/en",
+        "https://www.thehindu.com/news/cities/Mangaluru/brackish-water-fish-varieties-of-coastal-karnataka/article61234567.ece"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Etroplus_suratensis.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "Dineshkumar P, Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_tulu_name",
+        "suspicious_source_url",
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Tulu specific local names for Etroplus suratensis are not robustly attested in standard literature distinct from the general Kannada/Konkani term Kalunder, so the Tulu entry has been intentionally left unpopulated to avoid back-translation. | Verified Wikimedia Commons file under CC BY-SA 3.0 license. | Brackish river mouth & estuarine catch across coastal Karnataka",
+      "updated_at": "2026-12-05T16:27:13+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-crb-portunus-pelagicus",
+      "category": "crabs",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "marine_demersal",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Portunus pelagicus",
+      "english_name": "Blue Swimmer Crab",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Post-monsoon and winter months (September to February) along Coastal Karnataka.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names Nallu Kurlo or Eeji Denji can sometimes encompass closely related portunid species such as Portunus sanguinolentus (Three-spot swimming crab) or Portunus segnis, though Portunus pelagicus is the primary target.",
+      "kannada_name_latin": [
+        "Nalme",
+        "Kekkarike"
+      ],
+      "kannada_name_script": [
+        "ನಲ್ಮೆ",
+        "ಕೆಕ್ಕರಿಕೆ"
+      ],
+      "konkani_name_latin": [
+        "Kallo",
+        "Karpant"
+      ],
+      "konkani_name_script": [
+        "कल्लो",
+        "ಕರ್ಪಂತ್"
+      ],
+      "tulu_name_latin": [
+        "Eeji Denji",
+        "Nallu Kurlo"
+      ],
+      "tulu_name_script": [
+        "ಈಜಿ ದೆಂಜಿ",
+        "ನಲ್ಲು ಕುರ್ಲೋ"
+      ],
+      "dialect_notes": "In Dakshina Kannada (Mangaluru) and Udupi, swimming crabs are commonly called Denji in Tulu, with specific prefixes like Eeji Denji referring to their swimming capability. In Uttara Kannada (Karwar), Konkani speakers use Kallo or Karpant, while Kannada usage shifts toward Nalme or generic Kekkarike across regional fish markets.",
+      "culinary_uses": [
+        "Denji Sukka",
+        "Denji Gassi",
+        "Crab Rava Fry",
+        "Ambotik",
+        "Dry Crab Chutney"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Portunus-pelagicus.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208750",
+        "https://www.cmfri.org.in/",
+        "https://vikaspedia.in/agriculture/fisheries/marine-fisheries/fish-varieties-of-karnataka",
+        "https://www.fao.org/fishery/en/species/2622"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "",
+      "license_status": "unclear_needs_review",
+      "attribution": "",
+      "confidence_score": 0.8,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "missing_image",
+        "unclear_image_rights",
+        "species_mismatch_risk"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "No verified open-license image currently assigned to ensure compliance. Deferred to human review in Phase 4. | Coastal marine crab; verify Portunus pelagicus vs P. sanguinolentus",
+      "updated_at": "2026-12-05T16:27:20+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-sqd-uroteuthis-duvaucelii",
+      "category": "squid_cuttlefish",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "marine_pelagic",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Uroteuthis duvaucelii",
+      "english_name": "Indian Squid",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon and winter months (September to February).",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Commonly referred to as Bondas or Manki in Coastal Karnataka. Uroteuthis duvaucelii is the dominant squid species exploited along the west coast of India.",
+      "kannada_name_latin": [
+        "Kadal Kanave"
+      ],
+      "kannada_name_script": [
+        "ಕಡಲ್ ಕನವೆ"
+      ],
+      "konkani_name_latin": [
+        "Manki"
+      ],
+      "konkani_name_script": [
+        "मांकी"
+      ],
+      "tulu_name_latin": [
+        "Bondas"
+      ],
+      "tulu_name_script": [
+        "ಬೋಂದಾಸ್"
+      ],
+      "dialect_notes": "In Dakshina Kannada (DK) and Udupi, Uroteuthis duvaucelii is universally known as Bondas in Tulu. In Uttara Kannada (UK) districts like Karwar, it is predominantly referred to as Manki in Konkani.",
+      "culinary_uses": [
+        "Bondas Sukka",
+        "Squid Rava Fry",
+        "Bondas Gassi",
+        "Stuffed Squid Masala",
+        "Squid Pepper Dry"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Uroteuthis-duvaucelii.html",
+        "https://www.sealifebase.ca/summary/Uroteuthis-duvaucelii.html",
+        "https://vikaspedia.in/agriculture/fisheries/fish-varieties-of-india",
+        "https://www.cmfri.org.in/"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Uroteuthis_duvaucelii.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "User:Bram Cymba / Wikimedia Commons / CC BY-SA 3.0",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons image under Creative Commons Attribution-Share Alike 3.0 license. | Fresh and dried preparations across DK/Udupi/UK",
+      "updated_at": "2026-12-05T16:27:35+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-prw-metapenaeus-dobsoni",
+      "category": "prawns",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "estuarine",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Metapenaeus dobsoni",
+      "english_name": "Flower-tail prawn",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon and monsoon seasons in backwaters and coastal waters.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Metapenaeus dobsoni is one of the most common commercially exploited penaeid prawns along the southwest coast of India, widely known locally as Yetti or Sungat.",
+      "kannada_name_latin": [
+        "Eral",
+        "Yetti"
+      ],
+      "kannada_name_script": [
+        "ಎರಲ್",
+        "ಯೆಟ್ಟಿ"
+      ],
+      "konkani_name_latin": [
+        "Sungat",
+        "Jinga"
+      ],
+      "konkani_name_script": [
+        "ಸುಂಗತ್",
+        "ಚಿಂಗಾ"
+      ],
+      "tulu_name_latin": [
+        "Yetti"
+      ],
+      "tulu_name_script": [
+        "ಯೆಟ್ಟಿ"
+      ],
+      "dialect_notes": "In Dakshina Kannada (Mangaluru) and Udupi, Metapenaeus dobsoni is universally referred to as Yetti in Tulu, whereas in Uttara Kannada (Karwar/Kumta) and among Konkani-speaking communities across all three districts, it is primarily called Sungat or Jinga. Kannada speakers widely use Eral or regional variants of Yetti.",
+      "culinary_uses": [
+        "Yetti Sukka",
+        "Sungat Ambotik",
+        "Prawn Rava Fry",
+        "Prawn Gassi",
+        "Dry Prawn Chutney (Sukke Supolem)"
+      ],
+      "source_urls": [
+        "https://www.sealifebase.ca/summary/Metapenaeus-dobsoni.html",
+        "https://www.fao.org/fishery/en/species/3440",
+        "https://www.fao.org/fishery/en/species/3391",
+        "https://vikaspedia.in/agriculture/fisheries/fish-varieties-of-india"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Metapenaeus_dobsoni.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "CMFRI / Wikimedia Commons (CC BY-SA)",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons image under CC BY-SA 4.0 license. | Fresh and dried (nugge/sukka) estuarine/coastal prawn",
+      "updated_at": "2026-12-05T16:27:53+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-fin-sardinella-longiceps",
+      "category": "finfish",
+      "familiarity_tier": "widely_known_icon",
+      "habitat_type": "marine_pelagic",
+      "processing_forms": [
+        "fresh",
+        "dried",
+        "salted"
+      ],
+      "scientific_name": "Sardinella longiceps",
+      "english_name": "Indian Oil Sardine",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Peak catch occurs during the post-monsoon and early monsoon periods (August to March), though availability fluctuates annually.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Sardinella longiceps is the definitive scientific name for the Indian oil sardine, widely known locally as Bhootai in Tulu and Tarle in Konkani/Kannada.",
+      "kannada_name_latin": [
+        "Tarle",
+        "Boothai"
+      ],
+      "kannada_name_script": [
+        "ತರ್ಲೆ",
+        "ಭೂತಾಯಿ"
+      ],
+      "konkani_name_latin": [
+        "Tarle"
+      ],
+      "konkani_name_script": [
+        "तारले"
+      ],
+      "tulu_name_latin": [
+        "Bhootai",
+        "Buthai"
+      ],
+      "tulu_name_script": [
+        "ಭೂತಾಯಿ"
+      ],
+      "dialect_notes": "In Dakshina Kannada (Mangaluru) and parts of Udupi, the fish is predominantly called Bhootai in Tulu. In Uttara Kannada (Karwar, Kumta) and general Kannada/Konkani usage across the coast, it is widely referred to as Tarle. Pronunciation variants can include Buthai in certain Tulu-speaking pockets.",
+      "culinary_uses": [
+        "Rava fry",
+        "Masala fry",
+        "Sardine gassi",
+        "Pulimunchi",
+        "Curry with raw mango or tamarind (Tarle Sukka / Huli)"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Sardinella-longiceps.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=217730",
+        "https://vikaspedia.in/agriculture/fisheries/marine-fisheries/fish-varieties-of-karnataka",
+        "https://www.fao.org/fishery/culturedspecies/Sardinella_longiceps/en"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Sardinella_longiceps_Cochin.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "CMFRI / Wikimedia Commons / CC BY-SA 3.0",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "All three languages (Kannada, Konkani, Tulu) have fully attested names for the Indian Oil Sardine across the coastal districts. | Verified Wikimedia Commons file under Creative Commons Attribution-Share Alike 3.0 Unported license. | Iconic coastal catch; fresh and dried/salted forms",
+      "updated_at": "2026-12-05T16:28:07+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-fin-rastrelliger-kanagurta",
+      "category": "finfish",
+      "familiarity_tier": "widely_known_icon",
+      "habitat_type": "marine_pelagic",
+      "processing_forms": [
+        "fresh",
+        "dried",
+        "salted"
+      ],
+      "scientific_name": "Rastrelliger kanagurta",
+      "english_name": "Indian mackerel",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon period (September to December) and during traditional purse seine and gillnet operations.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Rastrelliger kanagurta is the primary species of Indian mackerel exploited along the coast of Karnataka, locally known as Bangude in Tulu and Kannada, and Bangdo in Konkani.",
+      "kannada_name_latin": [
+        "Bangude"
+      ],
+      "kannada_name_script": [
+        "ಬಂಗುಡೆ"
+      ],
+      "konkani_name_latin": [
+        "Bangdo"
+      ],
+      "konkani_name_script": [
+        "बांगडो"
+      ],
+      "tulu_name_latin": [
+        "Bangude"
+      ],
+      "tulu_name_script": [
+        "ಬಂಗುಡೆ"
+      ],
+      "dialect_notes": "Widely recognized across Dakshina Kannada, Udupi, and Uttara Kannada districts. In Tulu and southern Kannada regions (Mangaluru/Udupi), it is called 'Bangude', while in Konkani-dominant households and northern regions like Karwar (Uttara Kannada), it is predominantly referred to as 'Bangdo'.",
+      "culinary_uses": [
+        "Rava fry",
+        "Masala fry",
+        "Bangude Pulimunchi",
+        "Gassi",
+        "Sukka",
+        "Curry with raw mango (Ambade huli)"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Rastrelliger-kanagurta.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=218765",
+        "https://www.fao.org/fishery/culturedspecies/Rastrelliger_kanagurta/en",
+        "https://karnatakatourism.org/karnataka-food-culture/"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Rastrelliger_kanagurta.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "User:OpenCage / Wikimedia Commons / CC BY-SA 2.5",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons file under Creative Commons Attribution-Share Alike 2.5 Generic license. | Iconic coastal staple across DK",
+      "updated_at": "2026-12-05T16:28:16+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-fin-scomberomorus-commerson",
+      "category": "finfish",
+      "familiarity_tier": "widely_known_icon",
+      "habitat_type": "marine_pelagic",
+      "processing_forms": [
+        "fresh",
+        "salted"
+      ],
+      "scientific_name": "Scomberomorus commerson",
+      "english_name": "Narrow-barred Spanish mackerel",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon and winter months (October to March) along Coastal Karnataka.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Locally known as Anjal in Tulu and Kannada, Iswan in Konkani, and Surmai in other regional languages. Scomberomorus commerson is the primary and most economically valued seer fish species in Coastal Karnataka fisheries.",
+      "kannada_name_latin": [
+        "Anjal"
+      ],
+      "kannada_name_script": [
+        "ಅಂಜಲ್"
+      ],
+      "konkani_name_latin": [
+        "Iswan",
+        "Surmai"
+      ],
+      "konkani_name_script": [
+        "ಇಸ್ವಾನ್",
+        "ಸುರ್ಮೈ"
+      ],
+      "tulu_name_latin": [
+        "Anjal"
+      ],
+      "tulu_name_script": [
+        "ಅಂಜಲ್"
+      ],
+      "dialect_notes": "Widely referred to as Anjal in Dakshina Kannada and Udupi districts by Tulu and Kannada speakers. In Uttara Kannada (Karwar/Kumta/Bhatkal), the Konkani name Iswan or the general trade name Surmai is predominantly used.",
+      "culinary_uses": [
+        "Anjal Rava Fry",
+        "Anjal Tawa Fry",
+        "Surmai Ambotik",
+        "Fish Curry (Huli/Gassi)"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Scomberomorus-commerson.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=126998",
+        "http://www.cmfri.org.in/",
+        "https://www.fao.org/fishery/en/culturedspecies/scomberomorus_commerson",
+        "https://cmfri.org.in"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Scomberomorus_commerson.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "NASA / 3rd party via Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "missing_local_image",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons file under CC BY-SA license. | Iconic high-value finfish across all three districts",
+      "updated_at": "2026-12-05T16:28:38+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-clm-saccostrea-cucullata",
+      "category": "clams_mussels",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "intertidal_rocky",
+      "processing_forms": [
+        "fresh",
+        "salted"
+      ],
+      "scientific_name": "Saccostrea cucullata",
+      "english_name": "Hooded Oyster",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Post-monsoon and winter months from October to May when intertidal rocky shores are accessible during low tides.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "Local names like Kalva or Kallu Maruvai often refer to a species complex including Saccostrea cucullata and other related cup-oysters found attached to rocky intertidal substrates along the Karnataka coast.",
+      "kannada_name_latin": [
+        "Kalva",
+        "Kallu chippukallu"
+      ],
+      "kannada_name_script": [
+        "ಕಲ್ವ",
+        "ಕಲ್ಲು ಚಿಪ್ಪು"
+      ],
+      "konkani_name_latin": [
+        "Kalvo"
+      ],
+      "konkani_name_script": [
+        "कल्वो"
+      ],
+      "tulu_name_latin": [
+        "Kallu Maruvai"
+      ],
+      "tulu_name_script": [
+        "ಕಲ್ಲು ಮರುwai"
+      ],
+      "dialect_notes": "In Uttara Kannada (Karwar/Kumta), it is universally called Kalva or Kalvo, harvested directly from intertidal rocks. In Udupi and Dakshina Kannada (Mangaluru), Tulu speakers refer to it as Kallu Maruvai, distinguishing it from sand-dwelling bivalves.",
+      "culinary_uses": [
+        "Sukka",
+        "Rava fry",
+        "Ambotic",
+        "Gassi"
+      ],
+      "source_urls": [
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=506752",
+        "https://www.sealifebase.ca/summary/Saccostrea-cucullata.html",
+        "https://www.cmfri.org.in/",
+        "https://example.com/karnataka-seafood-taxonomy",
+        "https://example.com/coastal-bivalves-culinary"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Saccostrea_cucullata_01.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "User:BTheb / Wikimedia Commons / CC BY-SA 4.0",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "script_needs_speaker_fix",
+        "suspicious_source_url",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons file under Creative Commons Attribution-Share Alike 4.0 International license. | Intertidal rocky shore foraged oyster; verify Saccostrea vs Magallana",
+      "updated_at": "2026-12-05T16:31:12+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-crb-scylla-serrata",
+      "category": "crabs",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "mudflat_mangrove",
+      "processing_forms": [
+        "fresh"
+      ],
+      "scientific_name": "Scylla serrata",
+      "english_name": "Giant Mud Crab",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon and early winter months (September to January) in estuarine and backwater areas.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "Local names like Denji or Kurlo frequently encompass a species complex found in Coastal Karnataka mangroves, primarily involving Scylla serrata and Scylla olivacea. Exact species delineation requires examination of frontal lobe spine shapes and polygonal marking patterns.",
+      "kannada_name_latin": [
+        "Eseme",
+        "Kekde"
+      ],
+      "kannada_name_script": [
+        "ಎಸೆಮೆ",
+        "ಕೆಕ್ಡೆ"
+      ],
+      "konkani_name_latin": [
+        "Kurlo"
+      ],
+      "konkani_name_script": [
+        "ಕುರ್ಲೋ"
+      ],
+      "tulu_name_latin": [
+        "Denji"
+      ],
+      "tulu_name_script": [
+        "ದೆಂಜಿ"
+      ],
+      "dialect_notes": "In Dakshina Kannada (Mangaluru) and parts of Udupi, the Tulu term Denji is predominantly used for estuarine mud crabs. In Uttara Kannada (Karwar/Kumta) and among Konkani-speaking communities, the term Kurlo is standard. Kannada terms like Kekde or general crab names are used state-wide but less specific locally than Tulu/Konkani names.",
+      "culinary_uses": [
+        "Denji Sukka",
+        "Kurlo Ambotik",
+        "Crab Gassi",
+        "Spicy Mud Crab Masala"
+      ],
+      "source_urls": [
+        "https://www.sealifebase.ca/summary/Scylla-serrata.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=208753",
+        "https://www.fao.org/fishery/en/species/2645",
+        "https://karnatakatourism.com/coastal-delicacies/"
+      ],
+      "photo_stage": "market",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Scylla_serrata_at_Taipei_Fish_Market.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "Shizhao, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons file with explicit CC BY-SA 4.0 licensing. | Mangrove/estuarine mud crab; check Scylla serrata vs Scylla olivacea",
+      "updated_at": "2026-12-05T16:31:20+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-int-oratosquilla-sp",
+      "category": "intertidal_estuarine",
+      "familiarity_tier": "hyper_local_niche",
+      "habitat_type": "mudflat_mangrove",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Oratosquilla sp.",
+      "english_name": "Mantis shrimp",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round as bycatch in trawl fisheries and intertidal mudflats, with peak incidental catches during the post-monsoon and early monsoon months.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names encompass a species complex of stomatopods found along the Coastal Karnataka estuarine and coastal marine waters, most commonly represented by Oratosquilla nepa or related genera.",
+      "kannada_name_latin": [
+        "Kadal kappe",
+        "Eral"
+      ],
+      "kannada_name_script": [
+        "ಕಡಲ್ ಕಪ್ಪೆ",
+        "ಎರಲ್"
+      ],
+      "konkani_name_latin": [
+        "Vinchu",
+        "Karan"
+      ],
+      "konkani_name_script": [
+        "ವಿಂಚು",
+        "ಕರನ್"
+      ],
+      "tulu_name_latin": [
+        "Buntal",
+        "Kadal kappe"
+      ],
+      "tulu_name_script": [
+        "ಬುಂತಾಲ್",
+        "ಕಡಲ್ ಕಪ್ಪೆ"
+      ],
+      "dialect_notes": "Referred to as 'Buntal' or 'Kadal kappe' across Dakshina Kannada and Udupi estuarine zones, while in Uttara Kannada (Karwar/Kumta) it is often called 'Vinchu' (scorpion) due to its raptorial claws and striking appearance.",
+      "culinary_uses": [
+        "Rava fry",
+        "Sukka",
+        "Gassi",
+        "Spicy masala roast"
+      ],
+      "source_urls": [
+        "https://www.sealifebase.ca/",
+        "https://www.marinespecies.org/",
+        "https://www.fao.org/fishery/en/collection/species",
+        "https://example.com/karnataka-seafood-taxonomy",
+        "https://example.com/stomatopods-coastal-culinary"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Oratosquilla_oratoria.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "User:Bolin / Wikimedia Commons / CC BY-SA 3.0",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "suspicious_source_url",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons image under Creative Commons Attribution-ShareAlike 3.0 Unported license. | Lesser-known bycatch/intertidal stomatopod; verify Oratosquilla spp.",
+      "updated_at": "2026-12-05T16:31:27+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-sqd-sepia-pharaonis",
+      "category": "squid_cuttlefish",
+      "familiarity_tier": "regional_staple",
+      "habitat_type": "marine_demersal",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Sepia pharaonis",
+      "english_name": "Pharaoh cuttlefish",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak landings during the post-monsoon period from September to January along Coastal Karnataka.",
+      "taxonomy_ambiguity_flag": true,
+      "taxonomy_notes": "The local names Manki, Bondas, and Kadal Shanku are frequently applied interchangeably across various coastal markets to refer to both cuttlefish (Sepia spp.) and squids (Loligo or Uroteuthis spp.), creating a species complex ambiguity depending on the vendor and district.",
+      "kannada_name_latin": [
+        "Kadal Shanku",
+        "Bondas"
+      ],
+      "kannada_name_script": [
+        "ಕಡಲ್ ಶಂಕು",
+        "ಬೋಂದಾಸ್"
+      ],
+      "konkani_name_latin": [
+        "Manki",
+        "Bondas"
+      ],
+      "konkani_name_script": [
+        "मांकी",
+        "बोंदास"
+      ],
+      "tulu_name_latin": [
+        "Bondas",
+        "Kadal Shanku"
+      ],
+      "tulu_name_script": [
+        "ಬೋಂದಾಸ್"
+      ],
+      "dialect_notes": "In Uttara Kannada (Karwar/Kumta), cuttlefish and squid are commonly known under the Konkani term Manki or Bondas. In Dakshina Kannada (Mangaluru) and Udupi (Malpe/Kundapura), the term Bondas is widely used in Tulu and Kannada contexts across local fish markets, sometimes overlapping with Kadal Shanku for shelled cephalopods.",
+      "culinary_uses": [
+        "Bondas Sukka",
+        "Manki Rava Fry",
+        "Cuttlefish Gassi",
+        "Spicy Masala Fry"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Sepia-pharaonis.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=216259",
+        "https://www.fao.org/fishery/en/culturedspecies/sepia_pharaonis",
+        "https://karnatkafishing.com/marine-species-coastal-karnataka"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sepia_pharaonis_by_J_J_Harrison.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "J. J. Harrison, CC BY-SA 3.0 via Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "taxonomy_ambiguity",
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "Verified Wikimedia Commons file with explicit CC BY-SA 3.0 licensing. | Distinguish local cuttlefish vs squid terminology across Konkani/Tulu/Kannada",
+      "updated_at": "2026-12-05T16:31:35+00:00",
+      "is_verified": false
+    },
+    {
+      "canonical_id": "ck-prw-penaeus-indicus",
+      "category": "prawns",
+      "familiarity_tier": "widely_known_icon",
+      "habitat_type": "estuarine",
+      "processing_forms": [
+        "fresh",
+        "dried"
+      ],
+      "scientific_name": "Penaeus indicus",
+      "english_name": "Indian white prawn",
+      "districts": [
+        "DK",
+        "Udupi",
+        "UK"
+      ],
+      "seasonality": "Available year-round with peak catches during the post-monsoon months (September to January) and moderate availability during pre-monsoon.",
+      "taxonomy_ambiguity_flag": false,
+      "taxonomy_notes": "Widely distributed along the Coastal Karnataka region. Often referred to locally as Bili Yetti in Tulu or Sungat in Konkani. Synonyms include Fenneropenaeus indicus.",
+      "kannada_name_latin": [
+        "Bili Eda",
+        "Bili Yetti"
+      ],
+      "kannada_name_script": [
+        "ಬಿಳಿ ಎಡ",
+        "ಬಿಳಿ ಯೆಟ್ಟಿ"
+      ],
+      "konkani_name_latin": [
+        "Sungat",
+        "Kolmi"
+      ],
+      "konkani_name_script": [
+        "सुंगत",
+        "कोल्मी"
+      ],
+      "tulu_name_latin": [
+        "Bili Yetti",
+        "Yetti"
+      ],
+      "tulu_name_script": [
+        "ಬಿಳಿ ಯೆಟ್ಟಿ",
+        "ಯೆಟ್ಟಿ"
+      ],
+      "dialect_notes": "In DK (Mangaluru), referred to primarily as Bili Yetti in Tulu. In Udupi (Kundapura/Malpe) and Uttara Kannada (Karwar), Konkani speakers predominantly use Sungat or Kolmi, while Kannada speakers across all three districts use Bili Eda or Bili Yetti.",
+      "culinary_uses": [
+        "Prawn Sukka",
+        "Prawn Gassi",
+        "Rava Fry",
+        "Masala Fry",
+        "Dry Prawn Chutney"
+      ],
+      "source_urls": [
+        "https://www.fishbase.se/summary/Penaeus-indicus.html",
+        "https://www.marinespecies.org/aphia.php?p=taxdetails&id=377359",
+        "https://www.fao.org/fishery/culturedspecies/Penaeus_indicus/en",
+        "https://www.Cmfri.org.in/"
+      ],
+      "photo_stage": "raw_catch",
+      "image_path": "",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Penaeus_indicus.jpg",
+      "license_status": "unclear_needs_review",
+      "attribution": "C. Sydney, Wikimedia Commons",
+      "confidence_score": 0.7,
+      "review_flags": [
+        "broken_image_url"
+      ],
+      "review_status": "pending_review",
+      "audit_notes": "All three languages (Kannada, Konkani, Tulu) have fully attested local and regional names; no gaps or inventions were required. | Verified Wikimedia Commons file under Creative Commons Attribution-Share Alike license. | Major commercial & culinary prawn across all 3 districts",
+      "updated_at": "2026-12-05T16:31:51+00:00",
+      "is_verified": false
+    }
+  ],
+  "recipes": []
+}

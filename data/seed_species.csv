@@ -1,0 +1,19 @@
+seed_name,category,familiarity_tier,known_scientific_name,target_districts,notes
+Mudskipper / Estuarine Goby (Nivati / Bule),intertidal_estuarine,hyper_local_niche,,DK|Udupi|UK,Mudflat/mangrove intertidal catch; verify exact Boleophthalmus vs Periophthalmus species
+Rock Oyster / Kalva (Kallu Maruvai / Kalva),clams_mussels,hyper_local_niche,,DK|Udupi|UK,Intertidal rocky shore foraged oyster; verify Saccostrea vs Magallana
+Green Mussel (Neelakallu / Chippi / Kallu),clams_mussels,hyper_local_niche,Perna viridis,DK|Udupi|UK,Rocky intertidal mussel; compare DK/Udupi vs Karwar Konkani names
+Estuarine Mud Crab (Denji / Kurlo),crabs,hyper_local_niche,Scylla serrata,DK|Udupi|UK,Mangrove/estuarine mud crab; check Scylla serrata vs Scylla olivacea
+Mantis Shrimp (Chingri / Kadal Kappe),intertidal_estuarine,hyper_local_niche,,DK|Udupi|UK,Lesser-known bycatch/intertidal stomatopod; verify Oratosquilla spp.
+Razor Clam / Intertidal Bivalve (Kube / Bale Maruvai),intertidal_estuarine,hyper_local_niche,,DK|Udupi|UK,Estuarine sand/mudflat catch; verify local dialect boundaries
+Backwater Hard Clam (Maruvai / Tisre / Khube),clams_mussels,regional_staple,Meretrix casta,DK|Udupi|UK,Often overlaps with Meretrix meretrix and Paphia malabarica in local markets
+Silver Sillago / Lady Fish (Kane / Noglo),finfish,regional_staple,Sillago sihama,DK|Udupi|UK,Estuarine & shallow coastal staple; verify Sillago sihama vs S. vincenti
+Mullet (Shevto / Madal / Pare),finfish,regional_staple,,DK|Udupi|UK,Estuarine/monsoon catch spanning Mugil cephalus and Planiliza spp.
+Pearlspot / Green Chromide (Karimeen / Kalunder),finfish,regional_staple,Etroplus suratensis,DK|Udupi|UK,Brackish river mouth & estuarine catch across coastal Karnataka
+Blue Swimmer Crab (Nallu Kurlo / Eeji Denji),crabs,regional_staple,Portunus pelagicus,DK|Udupi|UK,Coastal marine crab; verify Portunus pelagicus vs P. sanguinolentus
+Indian Squid (Bondas / Manki / Kadal Kanave),squid_cuttlefish,regional_staple,Uroteuthis duvaucelii,DK|Udupi|UK,Fresh and dried preparations across DK/Udupi/UK
+Cuttlefish (Manki / Bondas / Kadal Shanku),squid_cuttlefish,regional_staple,Sepia pharaonis,DK|Udupi|UK,Distinguish local cuttlefish vs squid terminology across Konkani/Tulu/Kannada
+Speckled / Flower-tail Prawn (Yetti / Sungat),prawns,regional_staple,Metapenaeus dobsoni,DK|Udupi|UK,Fresh and dried (nugge/sukka) estuarine/coastal prawn
+Indian White Prawn (Bili Yetti / Sungat),prawns,widely_known_icon,Penaeus indicus,DK|Udupi|UK,Major commercial & culinary prawn across all 3 districts
+Indian Oil Sardine (Bhootai / Tarle),finfish,widely_known_icon,Sardinella longiceps,DK|Udupi|UK,Iconic coastal catch; fresh and dried/salted forms
+Indian Mackerel (Bangude / Bangdo),finfish,widely_known_icon,Rastrelliger kanagurta,DK|Udupi|UK,Iconic coastal staple across DK, Udupi, and UK (fresh, dried, salted)
+Seer Fish / Kingfish (Anjal / Iswan / Surmai),finfish,widely_known_icon,Scomberomorus commerson,DK|Udupi|UK,Iconic high-value finfish across all three districts

@@ -1,0 +1,33 @@
+name: Species Name or Fact Edit
+description: Suggest a Kannada, Konkani, or Tulu name/script fix, dialect note, or seasonal fact.
+title: "[Species Edit] "
+labels: ["community-contribution", "edit"]
+body:
+  - type: input
+    id: canonical_id
+    attributes:
+      label: Species Canonical ID
+      placeholder: e.g. ck-fin-rastrelliger-kanagurta
+    validations:
+      required: true
+  - type: input
+    id: language_names
+    attributes:
+      label: Kannada / Konkani / Tulu Name & Script Correction
+      placeholder: e.g. Konkani - बांगडो / Bangdo
+  - type: dropdown
+    id: district
+    attributes:
+      label: District Context
+      options:
+        - Dakshina Kannada (DK)
+        - Udupi
+        - Uttara Kannada (UK)
+        - All Coastal Karnataka
+  - type: textarea
+    id: notes
+    attributes:
+      label: Dialect Notes, Habitat, or Interesting Facts
+      placeholder: Explain the local dialect usage, catch season, or correction.
+    validations:
+      required: true

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matsya Kosha — Coastal Karnataka Trilingual Seafood Wiki</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Kannada:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow">Open Coastal Knowledge Commons · DK · Udupi · UK</span>
+          <h1 id="site-title">Matsya Kosha</h1>
+          <p id="site-subtitle" class="subtitle">
+            Coastal Karnataka Trilingual Seafood Atlas &amp; Community Recipe Wiki
+          </p>
+          <p class="hero-note">
+            Explore finfish, prawns, crabs, bivalves, cephalopods, and lesser-known intertidal catch from
+            least known to iconic staples. Help verify <strong>Kannada</strong>, <strong>Konkani</strong>,
+            and <strong>Tulu</strong> names, correct dialect facts, and share family coastal recipes.
+          </p>
+          <div class="hero-actions">
+            <button id="btn-propose-species" class="btn btn-primary" type="button">
+              + Propose Missing Species
+            </button>
+            <button id="btn-view-drafts" class="btn btn-secondary" type="button">
+              My Community Drafts (<span id="draft-count">0</span>)
+            </button>
+          </div>
+        </div>
+        <div class="stats-grid" aria-label="Dataset summary">
+          <div class="stat-card">
+            <span class="stat-value" id="stat-total">0</span>
+            <span class="stat-label">Documented Species</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-verified">0</span>
+            <span class="stat-label">Speaker Verified</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-review">0</span>
+            <span class="stat-label">Needs Review</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-recipes">0</span>
+            <span class="stat-label">Recipes &amp; Drafts</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main-content">
+      <section class="controls-panel" aria-label="Search and filters">
+        <div class="search-row">
+          <label class="sr-only" for="search-input">Search seafood</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search English, scientific, ಕನ್ನಡ, ಕोंकणी / देवनागरी, Tulu, or dish (e.g. Bangude, Tisre, Pulimunchi)..."
+          />
+          <select id="category-filter" aria-label="Filter by category">
+            <option value="all">All Categories</option>
+            <option value="finfish">Finfish</option>
+            <option value="prawns">Prawns</option>
+            <option value="crabs">Crabs</option>
+            <option value="clams_mussels">Clams &amp; Mussels</option>
+            <option value="squid_cuttlefish">Squid &amp; Cuttlefish</option>
+            <option value="intertidal_estuarine">Intertidal &amp; Estuarine</option>
+          </select>
+          <select id="status-filter" aria-label="Filter by review status">
+            <option value="all">All Statuses</option>
+            <option value="needs_review">Needs Speaker Review</option>
+            <option value="verified">Speaker Verified Only</option>
+          </select>
+          <select id="sort-select" aria-label="Sort species">
+            <option value="least_to_most">Least -&gt; Most Known</option>
+            <option value="most_to_least">Most -&gt; Least Known</option>
+            <option value="alpha">English Name (A–Z)</option>
+            <option value="needs_help">Most Review Flags First</option>
+          </select>
+        </div>
+
+        <div class="pill-rows">
+          <div class="pill-group" role="group" aria-label="Familiarity tier filter">
+            <span class="pill-label">Tier:</span>
+            <button class="pill active" data-tier="all" type="button">All</button>
+            <button class="pill" data-tier="hyper_local_niche" type="button">Hyper-Local Niche</button>
+            <button class="pill" data-tier="regional_staple" type="button">Regional Staple</button>
+            <button class="pill" data-tier="widely_known_icon" type="button">Widely Known Icon</button>
+          </div>
+          <div class="pill-group" role="group" aria-label="District filter">
+            <span class="pill-label">District:</span>
+            <button class="pill active" data-district="all" type="button">All</button>
+            <button class="pill" data-district="DK" type="button">Dakshina Kannada (DK)</button>
+            <button class="pill" data-district="Udupi" type="button">Udupi</button>
+            <button class="pill" data-district="UK" type="button">Uttara Kannada (UK)</button>
+          </div>
+        </div>
+      </section>
+
+      <div class="results-bar">
+        <span id="results-count">Loading species...</span>
+        <span id="config-banner" class="config-banner"></span>
+      </div>
+
+      <section id="species-grid" class="species-grid" aria-live="polite"></section>
+    </main>
+
+    <!-- Species Wiki Detail & Edit Modal -->
+    <dialog id="species-modal" class="modal">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <div id="modal-badges" class="badge-row"></div>
+            <h2 id="modal-title"></h2>
+            <p id="modal-scientific" class="scientific-subtitle"></p>
+          </div>
+          <button id="modal-close" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+        </div>
+
+        <div class="modal-tabs" role="tablist">
+          <button class="tab-btn active" data-tab="overview" type="button">Wiki Entry</button>
+          <button class="tab-btn" data-tab="edit" type="button">Edit Names &amp; Facts</button>
+          <button class="tab-btn" data-tab="recipe" type="button">Write a Recipe</button>
+        </div>
+
+        <div id="tab-overview" class="tab-panel active"></div>
+
+        <form id="tab-edit" class="tab-panel form-panel">
+          <p class="form-intro">
+            Spot a missing Tulu/Kannada/Konkani word, a script typo, or an interesting seasonal/fishing fact?
+            Submit a correction below. Your preview appears locally immediately, and you can send it for review.
+          </p>
+          <div class="form-grid">
+            <label>
+              Kannada Name (Latin + Script)
+              <input id="edit-kannada" type="text" placeholder="e.g. ಬಂಗುಡೆ / Bangude" />
+            </label>
+            <label>
+              Konkani Name (Latin + Script)
+              <input id="edit-konkani" type="text" placeholder="e.g. बांगडो / Bangdo" />
+            </label>
+            <label>
+              Tulu Name (Latin + Script)
+              <input id="edit-tulu" type="text" placeholder="e.g. ಬಂಗುಡೆ / Bangude" />
+            </label>
+            <label>
+              Your District / Dialect Context
+              <select id="edit-district">
+                <option value="DK">Dakshina Kannada (Mangaluru / DK)</option>
+                <option value="Udupi">Udupi (Malpe / Kundapura)</option>
+                <option value="UK">Uttara Kannada (Karwar / Kumta / Bhatkal)</option>
+                <option value="All">All Coastal Karnataka</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Dialect, Habitat, Seasonality, or Interesting Cultural Fact
+            <textarea
+              id="edit-facts"
+              rows="4"
+              placeholder="Share local market names, monsoon vs post-monsoon notes, size grades, or traditional foraging knowledge..."
+            ></textarea>
+          </label>
+          <div class="form-grid">
+            <label>
+              Photo URL / Local Photo Note (Optional, CC or Own Photo)
+              <input id="edit-photo-note" type="text" placeholder="Link to your CC/Wikimedia photo or note" />
+            </label>
+            <label>
+              Your Name / Community Credit (Optional)
+              <input id="edit-contributor" type="text" placeholder="e.g. Ramesh K., Karwar" />
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Preview &amp; Prepare Submission</button>
+          </div>
+        </form>
+
+        <form id="tab-recipe" class="tab-panel form-panel">
+          <p class="form-intro">
+            Share an authentic family or coastal kitchen recipe for this catch (e.g. Pulimunchi, Gassi,
+            Sukka, Ambotik, Rava Fry, Huli, or Dried Fish Chutney).
+          </p>
+          <div class="form-grid">
+            <label>
+              Recipe Title *
+              <input id="recipe-title" type="text" required placeholder="e.g. Karwar Bangdo Hooman" />
+            </label>
+            <label>
+              Cuisine / Dialect Tradition
+              <input
+                id="recipe-tradition"
+                type="text"
+                placeholder="e.g. Karwar Konkani, Mangaluru Tulu, Kundapura Kannada"
+              />
+            </label>
+            <label>
+              Catch Form
+              <select id="recipe-form">
+                <option value="fresh">Fresh</option>
+                <option value="dried">Dried</option>
+                <option value="salted">Salted</option>
+              </select>
+            </label>
+            <label>
+              Prep + Cook Time (minutes)
+              <input id="recipe-time" type="number" min="5" max="480" placeholder="35" />
+            </label>
+          </div>
+          <label>
+            Ingredients (one per line) *
+            <textarea
+              id="recipe-ingredients"
+              rows="4"
+              required
+              placeholder="4 fresh Indian mackerel, cleaned&#10;1 cup grated coconut&#10;6 roasted Byadagi chillies..."
+            ></textarea>
+          </label>
+          <label>
+            Cooking Steps (one per line) *
+            <textarea
+              id="recipe-steps"
+              rows="4"
+              required
+              placeholder="Grind coconut, chillies, turmeric, and tamarind to a smooth paste.&#10;Simmer the curry gently and slide in the fish..."
+            ></textarea>
+          </label>
+          <div class="form-grid">
+            <label>
+              Contributor Name *
+              <input id="recipe-contributor" type="text" required placeholder="e.g. Sunita Pai" />
+            </label>
+            <label>
+              District / Town
+              <input id="recipe-district" type="text" placeholder="e.g. Kumta, UK" />
+            </label>
+          </div>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Add Recipe Draft &amp; Submit</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- Propose Missing Species Modal -->
+    <dialog id="new-species-modal" class="modal">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <span class="badge badge-niche">Community Contribution</span>
+            <h2>Propose a Missing Coastal Species</h2>
+          </div>
+          <button id="new-species-close" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+        </div>
+        <form id="new-species-form" class="form-panel">
+          <div class="form-grid">
+            <label>
+              Local Name(s) *
+              <input id="new-local-name" type="text" required placeholder="e.g. Shevto / Madal" />
+            </label>
+            <label>
+              Language(s) (Kannada / Konkani / Tulu) *
+              <input id="new-languages" type="text" required placeholder="e.g. Konkani (Karwar), Tulu (DK)" />
+            </label>
+            <label>
+              English / Scientific Name (if known)
+              <input id="new-sci-name" type="text" placeholder="Optional" />
+            </label>
+            <label>
+              Category
+              <select id="new-category">
+                <option value="intertidal_estuarine">Intertidal &amp; Estuarine</option>
+                <option value="finfish">Finfish</option>
+                <option value="prawns">Prawns</option>
+                <option value="crabs">Crabs</option>
+                <option value="clams_mussels">Clams &amp; Mussels</option>
+                <option value="squid_cuttlefish">Squid &amp; Cuttlefish</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Where is it caught/sold, and how is it cooked? *
+            <textarea
+              id="new-notes"
+              rows="4"
+              required
+              placeholder="Describe the district, estuary/rocky shore/market, seasonality, and common dishes..."
+            ></textarea>
+          </label>
+          <label>
+            Your Name &amp; District
+            <input id="new-contributor" type="text" placeholder="Optional" />
+          </label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Prepare Species Proposal</button>
+          </div>
+        </form>
+      </div>
+    </dialog>
+
+    <!-- Submission & Drafts Drawer Modal -->
+    <dialog id="drafts-modal" class="modal">
+      <div class="modal-shell">
+        <div class="modal-header">
+          <div>
+            <span class="badge badge-staple">Community Submissions</span>
+            <h2>Your Local Drafts &amp; Export</h2>
+          </div>
+          <button id="drafts-close" class="icon-btn" type="button" aria-label="Close modal">✕</button>
+        </div>
+        <div id="drafts-body" class="drafts-body"></div>
+      </div>
+    </dialog>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p id="footer-note">
+          Coastal Karnataka Trilingual Seafood Database (DK · Udupi · UK). AI-assisted drafts stay flagged
+          until verified by native Kannada, Konkani, and Tulu speakers.
+        </p>
+      </div>
+    </footer>
+
+    <script src="site-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+name: Coastal Seafood Recipe Submission
+description: Share a traditional Kannada, Konkani, or Tulu seafood recipe.
+title: "[Recipe] "
+labels: ["community-contribution", "recipe"]
+body:
+  - type: input
+    id: canonical_id
+    attributes:
+      label: Species Canonical ID (or Common Name)
+      placeholder: e.g. ck-clm-meretrix-casta
+    validations:
+      required: true
+  - type: input
+    id: recipe_title
+    attributes:
+      label: Dish Title
+      placeholder: e.g. Tisre Sukka / Maruvai Pundi
+    validations:
+      required: true
+  - type: input
+    id: tradition
+    attributes:
+      label: Language / Coastal Region
+      placeholder: e.g. Karwar Konkani, Mangaluru Tulu, Kundapura Kannada
+  - type: textarea
+    id: ingredients
+    attributes:
+      label: Ingredients
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Cooking Method
+    validations:
+      required: true
